@@ -19,7 +19,7 @@ To add:
 - Detection for level up screen (for choosing perks, which can be avoided by turning on auto perks).
 """
 
-ADB = ["adb", "-s", "2053449"]
+ADB = ["adb"]
 
 KEY_UP    = 19
 KEY_DOWN  = 20

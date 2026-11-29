@@ -1,2 +1,9 @@
-commands.txt
-debug/
+commands.md
+*.pyc
+.venv
+detect
+dataset
+outputs
+apk
+label_studio_import
+runs/detect

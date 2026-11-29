@@ -1,0 +1,8 @@
+# Relative paths are resolved from the repository root; ~ expands to your home directory.
+[paths]
+apk_root = "apk/Mr+Autofire_5.1.2_APKPure/games.lightheart.mrautofire"
+model_runs = "detect/runs"
+best_model_name = "mr_autofire_v3"
+
+[video]
+source = "/dev/video2"
